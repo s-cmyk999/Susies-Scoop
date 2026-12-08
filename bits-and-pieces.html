@@ -19,32 +19,51 @@
 
   <!-- Main content -->
   <div id="main">
+
+    <!--
+      PHOTOS FOR THIS PAGE (upload into the "images" folder, as real JPEGs):
+        bits1.jpg  = story block 1 (photo on the left)
+        bits2.jpg  = story block 2 (photo on the right)
+        bits3.jpg, bits4.jpg, bits5.jpg = the 3 gallery photos at the bottom
+      A photo that hasn't been uploaded yet stays hidden.
+    -->
+
+    <!-- 1. INTRO -->
     <section>
       <h2>Bits &amp; pieces</h2>
-      <p>Facts and updates. Write more about this part of your life here!</p>
+      <p>Facts and updates. Write 2 or 3 sentences introducing this part of your life.</p>
+      <hr />
 
-      <!--
-        HOW TO ADD PHOTOS
-        1. Export your photos as JPEG (iPhone: Preview > File > Export > JPEG).
-        2. Rename them bits1.jpg, bits2.jpg, bits3.jpg ... up to bits6.jpg
-        3. Upload them into the "images" folder of the repo.
-        They will show up here automatically. Empty spots stay hidden.
-        Want more than 6? Copy one of the lines below and change the number.
-        col-4 = 3 photos per row, col-6 = 2 per row, col-12 = 1 big photo.
-      -->
-      <div class="box alt">
-        <div class="row gtr-50 gtr-uniform">
-          <div class="col-4"><span class="image fit"><img src="images/bits1.jpg" alt="" onerror="this.closest('.col-4').style.display='none'" /></span></div>
-          <div class="col-4"><span class="image fit"><img src="images/bits2.jpg" alt="" onerror="this.closest('.col-4').style.display='none'" /></span></div>
-          <div class="col-4"><span class="image fit"><img src="images/bits3.jpg" alt="" onerror="this.closest('.col-4').style.display='none'" /></span></div>
-          <div class="col-4"><span class="image fit"><img src="images/bits4.jpg" alt="" onerror="this.closest('.col-4').style.display='none'" /></span></div>
-          <div class="col-4"><span class="image fit"><img src="images/bits5.jpg" alt="" onerror="this.closest('.col-4').style.display='none'" /></span></div>
-          <div class="col-4"><span class="image fit"><img src="images/bits6.jpg" alt="" onerror="this.closest('.col-4').style.display='none'" /></span></div>
-        </div>
-      </div>
-
-      <p>Add more writing below the photos if you want.</p>
+      <!-- 2. STORY BLOCKS -->
+      <p><span class="image left"><img src="images/bits1.jpg" alt="" onerror="this.parentElement.style.display='none'" /></span>
+      <strong>First story title</strong><br />
+      Write a few sentences here about this memory or this part of your life. What happened, who was there, and why it matters to you.</p>
+      <hr />
+      <p><span class="image right"><img src="images/bits2.jpg" alt="" onerror="this.parentElement.style.display='none'" /></span>
+      <strong>Second story title</strong><br />
+      Write a few sentences here about this memory or this part of your life. What happened, who was there, and why it matters to you.</p>
+      <hr />
     </section>
+
+    <!-- 3. PHOTO GALLERY (click a photo to see it bigger) -->
+    <section id="two">
+      <h3>More photos</h3>
+      <div class="row">
+          <article class="col-4 col-12-xsmall work-item">
+            <a href="images/bits3.jpg" class="image fit thumb"><img src="images/bits3.jpg" alt="" onerror="this.closest('article').style.display='none'" /></a>
+            <h3>Caption here</h3>
+          </article>
+          <article class="col-4 col-12-xsmall work-item">
+            <a href="images/bits4.jpg" class="image fit thumb"><img src="images/bits4.jpg" alt="" onerror="this.closest('article').style.display='none'" /></a>
+            <h3>Caption here</h3>
+          </article>
+          <article class="col-4 col-12-xsmall work-item">
+            <a href="images/bits5.jpg" class="image fit thumb"><img src="images/bits5.jpg" alt="" onerror="this.closest('article').style.display='none'" /></a>
+            <h3>Caption here</h3>
+          </article>
+      </div>
+    </section>
+
   </div>
 
   <!-- Footer -->
